@@ -260,7 +260,7 @@ function Scene({ layoutStress }: { layoutStress: number }) {
       <fog attach="fog" args={["#04040a", 6, 26]} />
       <Suspense fallback={null}>
         <Environment
-          preset="city"
+          files="/hdri/potsdamer_platz_1k.hdr"
           environmentIntensity={0.92}
           background={false}
         />
